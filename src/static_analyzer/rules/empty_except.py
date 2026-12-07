@@ -51,6 +51,7 @@ class EmptyExceptRule(BaseRule):
             findings.append(
                 Finding(
                     rule_id=self.rule_id,
+                    rule_name=self.name,
                     message="Empty except block found.",
                     file_path=file_path,
                     line_number=handler.lineno,

@@ -23,10 +23,13 @@ class Finding:
     line_number: int
     severity: Severity = Severity.WARNING
     column_number: int | None = None
+    rule_name: str | None = None
 
     def to_dict(self) -> dict[str, Any]:
 
 
         data = asdict(self)
         data["severity"] = self.severity.value
+        if self.rule_name is None:
+            del data["rule_name"]
         return data

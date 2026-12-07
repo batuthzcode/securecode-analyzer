@@ -1,5 +1,10 @@
 # Dependency Scanner - Technical Design
 
+Uygulanan tasarımda requirements okuyucu, paket adı normalizasyonu, OSV istemcisi
+ve yanıt ayrıştırıcısı ayrı adımlardır. `DependencyScanner` bunları sorgu kaynağı
+arayüzü üzerinden birleştirir. CLI aynı sonucu metin veya JSON biçiminde gösterir.
+[Mimari özette](../../architecture.md) canlı ve çevrimdışı akışın ilişkisi açıklanır.
+
 ## Genel Yaklaşım
 
 Dependency Scanner, Python projelerinde kullanılan paketleri ve sürümlerini analiz ederek bilinen güvenlik açıklarını tespit edecektir.

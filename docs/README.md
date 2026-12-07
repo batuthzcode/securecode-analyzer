@@ -6,6 +6,9 @@ Bu klasörde projenin genel dokümanları ve üç ana bileşene ait dokümanlar 
 
 - [Kurulum ve Kullanım](../README.md#kurulum)
 - [Proje Kapsamı](scope.md)
+- [Uygulanan Mimari ve Kararlar](architecture.md)
+- [Demo ve Sunum Akışı](demo.md)
+- [Staj Projesi Kapanış Raporu](final-report.md)
 - [Beş Haftalık Proje Planı](project-plan.md)
 - [GitHub Actions CI](ci.md)
 - [Whole-Project Self-Analysis ve Test Coverage](self-analysis.md)

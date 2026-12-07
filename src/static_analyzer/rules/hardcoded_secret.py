@@ -118,6 +118,7 @@ class HardcodedSecretRule(BaseRule):
 
         return Finding(
             rule_id=self.rule_id,
+            rule_name=self.name,
             message="Possible hardcoded secret found.",
             file_path=file_path,
             line_number=target.lineno,

@@ -1199,6 +1199,10 @@ Sub-task’ler:
 * Proje planında tamamlanan ve tamamlanmayan işleri işaretle.
 * Mimari kararları güncelle.
 
+**Durum:** Tamamlandı. [Mimari kararlar](architecture.md) ve
+[gerçekleşen kapsam](scope.md) üretim koduna göre güncellendi. Her bileşenin
+analiz ve tasarım belgelerinde ilk sürümün gerçekleşen kapsamı belirtildi.
+
 ## Backlog 5.8 — Demo ve sunum
 
 **Öncelik:** P1
@@ -1230,6 +1234,11 @@ Sub-task’ler:
 * Karşılaşılan riskleri ve öğrendiklerini anlat.
 * Opsiyonel geliştirmeleri belirt.
 
+**Durum:** Yerel demo komutları, beklenen raporlar ve beş dakikalık sunum
+akışı [demo kılavuzunda](demo.md) hazır. Kaydedilmiş OSV verisi internet
+kesintisinde kullanılabilir. GitHub Actions görünümü, sunulacak commit’e ait
+çalışma üzerinden gösterilir.
+
 ## Hafta 5 teslimleri
 
 * GitHub Actions pipeline
@@ -1241,7 +1250,7 @@ Sub-task’ler:
 * Demo senaryosu
 * Son Pull Request
 * Proje sunumu
-* Son haftalık rapor
+* [Son haftalık rapor](final-report.md)
 
 # 11. İşler Arası Bağımlılıklar
 

@@ -1,6 +1,8 @@
 # SecureCode Analyzer
 
 [![CI](https://github.com/batuthzcode/securecode-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/batuthzcode/securecode-analyzer/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 SecureCode Analyzer, Python projeleri için iki bağımsız komut satırı aracı ve
 bu araçların kontrollü olarak gösterildiği küçük bir Flask uygulaması içerir:
@@ -11,7 +13,7 @@ bu araçların kontrollü olarak gösterildiği küçük bir Flask uygulaması i
 - Gerçek credential içermeyen, çalışan uygulamadan izole güvenlik demo
   fixture'ları
 
-Proje Python `3.11+` destekler. Mevcut doğrulama paketi 1.065 test, `%98,6`
+Proje Python `3.11+` destekler. Mevcut doğrulama paketi 1.066 test, `%98,6`
 birleşik statement/branch coverage, whole-project self-analysis ve offline OSV
 entegrasyon kontrolü içerir.
 
@@ -67,6 +69,19 @@ requirements.txt
 `SA005` secret değerini rapora yazmaz; yalnızca genel bir bulgu mesajı üretir.
 
 ## Kurulum
+
+Windows PowerShell'de sanal ortamı etkinleştirmeden hızlı başlangıç:
+
+```powershell
+git clone https://github.com/batuthzcode/securecode-analyzer.git
+cd securecode-analyzer
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
+.\.venv\Scripts\securecode-analyzer.exe src
+.\.venv\Scripts\securecode-dependency-scan.exe --help
+```
+
+Linux, macOS ve farklı Windows kabukları için ayrıntılı kurulum aşağıda yer alır.
 
 ### 1. Repository'yi klonla
 
@@ -140,6 +155,9 @@ securecode-analyzer .
 
 ### JSON çıktı
 
+Yerleşik kuralların bulgularında kural kimliği `rule_id`, okunabilir kural
+adı `rule_name` alanında yer alır.
+
 ```text
 securecode-analyzer src --format json
 ```
@@ -186,7 +204,7 @@ info < warning < error
 ### Örnek terminal çıktısı
 
 ```text
-[WARNING] SA005 src/example.py:1:1 - Possible hardcoded secret found.
+[WARNING] SA005 src/example.py:1:1 - Possible hardcoded secret found. [Hardcoded Secret]
 
 1 finding found.
 ```
@@ -402,12 +420,30 @@ raporları paylaşmadan önce içeriği inceleyin.
 ## Dokümantasyon
 
 - [Proje dokümantasyonu](docs/README.md)
+- [Uygulanan mimari ve kararlar](docs/architecture.md)
+- [Yerel demo ve sunum akışı](docs/demo.md)
 - [Proje kapsamı](docs/scope.md)
 - [Beş haftalık proje planı](docs/project-plan.md)
 - [Whole-project self-analysis ve coverage](docs/self-analysis.md)
 - [GitHub Actions CI](docs/ci.md)
+- [Staj projesi kapanış raporu](docs/final-report.md)
+
+## Proje Yapısı
+
+| Konum | İçerik |
+| --- | --- |
+| `src/static_analyzer/` | Statik analiz motoru ve CLI |
+| `src/dependency_scanner/` | Bağımlılık tarayıcısı ve CLI |
+| `sample_app/` | Flask örnek uygulaması |
+| `tests/` | Birim ve entegrasyon testleri |
+| `docs/` | Kapsam, tasarım, kurulum ve demo dokümanları |
+| `reports/` | Tekrarlanabilir örnek raporlar |
 
 ## Geliştirme Akışı
 
 Değişiklikler ayrı branch'lerde hazırlanır, test ve güvenlik gate'lerinden
 geçen Pull Request'ler review sonrasında `main` branch'ine squash merge edilir.
+
+## Lisans
+
+[MIT](LICENSE)

@@ -1,5 +1,10 @@
 # Static Code Analyzer - Analiz
 
+İlk sürüm, Python klasörlerinde altı AST veya metin kuralı çalıştırır ve bulguları
+terminal veya JSON biçiminde raporlar. Her bulgu kural kimliği, konum ve önem
+seviyesi taşır. `--fail-on` çıkış kodunu belirler. Ayrıntılı gereksinimler aşağıda,
+sürümün tamamlanan kapsamı [mimari özette](../../architecture.md) yer alır.
+
 ## 1. Amaç
 
 Static Code Analyzer bileşeninin amacı, Python kaynak kodlarını çalıştırmadan

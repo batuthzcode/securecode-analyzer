@@ -1,5 +1,10 @@
 # Static Code Analyzer - Teknik Tasarım
 
+Uygulanan akış `ProjectAnalyzer` ile başlar. `FileScanner` dosyaları keşfeder,
+`SourceReader` kaynak metnini okur ve `AnalysisEngine` AST ve metin kurallarını
+çalıştırır. CLI sıralı bulguları biçimlendirir ve önem eşiğine göre çıkış kodu üretir.
+[Mimari özet](../../architecture.md), bu tasarımın diğer bileşenlerle bağlantısını gösterir.
+
 ## 1. Genel Yaklaşım
 
 Static Code Analyzer, Python kaynak kodlarını çalıştırmadan inceleyerek temel

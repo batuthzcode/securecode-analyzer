@@ -4,7 +4,7 @@
 
 Bu projenin amacı, Python projelerinde temel kod kalitesi problemlerini tespit eden bir statik kod analiz aracı ve kullanılan bağımlılıklardaki bilinen güvenlik açıklarını tespit eden bir bağımlılık güvenlik tarama aracı geliştirmektir.
 
-Geliştirilecek araçlar komut satırı üzerinden çalışabilecek, terminal veya JSON formatında rapor oluşturabilecek ve CI/CD süreçlerine entegre edilebilecektir.
+Araçlar komut satırından çalışır, terminal veya JSON biçiminde rapor üretir ve GitHub Actions üzerinden doğrulanır.
 
 ## 2. Çözülecek Problem
 
@@ -22,19 +22,14 @@ Bu proje aşağıdaki problemlere temel seviyede çözüm üretmeyi hedeflemekte
 
 ## 3. Proje Kapsamı
 
-Proje kapsamında aşağıdaki bileşenler geliştirilecektir:
+İlk sürümde tamamlanan bileşenler şunlardır.
 
-- Python kaynak dosyalarını tarayan statik analiz aracı
-- En az 3-5 statik analiz kuralı
-- `requirements.txt` dosyasını okuyabilen bağımlılık tarayıcı
-- Gerçek kaynaklardan alınmış güvenlik açığı verileriyle karşılaştırma
-- Terminal çıktısı
-- JSON raporu
-- Önem seviyesine göre exit code üretimi
-- Basit örnek web uygulaması
-- Unit ve entegrasyon testleri
-- GitHub Actions CI/CD pipeline
-- Kurulum ve kullanım dokümantasyonu
+- Python kaynaklarını çalıştırmadan inceleyen altı statik analiz kuralı
+- `requirements.txt` içindeki `paket==sürüm` girdilerini OSV ile karşılaştıran bağımlılık tarayıcısı
+- Terminal ve JSON raporları ile her iki araç için önem seviyesine göre çıkış kodu
+- Bellekte görev saklayan ve HTML ile JSON işlemleri sunan Flask demo uygulaması
+- Birim ve entegrasyon testleri, test kapsamı denetimi ve GitHub Actions iş akışı
+- Kurulum, kullanım, mimari ve çevrimdışı demo dokümantasyonu
 
 ## 4. Kapsam Dışı Konular
 
@@ -72,7 +67,7 @@ Kullanıcı bir `requirements.txt` dosyasını araca verir. Araç bağımlılık
 
 ### CI/CD kullanımı
 
-Araçlar bir Pull Request sırasında GitHub Actions üzerinden çalıştırılır. Belirlenen önem seviyesinin üzerinde bir problem bulunursa pipeline başarısız olur.
+GitHub Actions, pull request ve `main` dalına yapılan push işlemlerinde çalışır. Bulgular seçilen önem eşiğini karşılıyorsa ilgili komut başarısızlık kodu üretir. CI’daki bağımlılık taraması, aynı sonucu yeniden üretebilmek için kaydedilmiş OSV yanıtını kullanır.
 
 ## 7. Başarı Kriterleri
 
@@ -93,5 +88,7 @@ Proje aşağıdaki koşullar sağlandığında başarılı kabul edilecektir:
 ## Navigation
 
 - [Proje dokümantasyonuna dön](README.md)
+- [Uygulanan mimariyi incele](architecture.md)
+- [Çevrimdışı demoyu çalıştır](demo.md)
 - [Tüm bileşenlere git](components/README.md)
 - [Projenin ana sayfasına dön](../README.md)
