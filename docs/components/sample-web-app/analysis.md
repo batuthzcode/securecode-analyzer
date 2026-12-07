@@ -1,5 +1,10 @@
 # Sample Web Application - Analysis
 
+İlk sürümde görev oluşturma, listeleme, düzenleme ve silme HTML arayüzünde ve JSON
+API’de kullanılabilir. Görevler bellekte saklanır. Güvenlik raporlarına girdi olan
+örnekler ayrı dosyalarda tutulur. [Demo kılavuzu](../../demo.md) uygulamayı ve
+analiz raporlarını birlikte gösterir.
+
 ## Amaç
 
 Bu bileşenin amacı, Static Code Analyzer ve Dependency Scanner bileşenlerinin üzerinde çalıştırılabileceği basit bir Flask web uygulaması geliştirmektir.

@@ -266,19 +266,16 @@ Doğrulanan mevcut sonuç:
 CI workflow contract tests: 18 passed
 Offline dependency CI tests: 21 passed
 Python 3.11 compatibility tests: 1 passed
-Complete test suite: 1044 passed
+Complete test suite: 1066 passed
 Combined statement/branch coverage: 98.6% (97.0% required)
 Whole-project self-analysis check: passed (5 intentional findings)
 Workflow YAML parse check: passed
 ```
 
-## Sonraki Güvenlik Job'ları
+## Demo ve doğrulama
 
-Backlog 5.1, 5.2, 5.3, 5.4 ve 5.5 tamamlanmıştır. Sonraki aşama:
-
-1. Backlog 5.6 kapsamında README ve kullanım dokümantasyonunu tamamlama
-
-Bu ayrım her güvenlik gate'inin davranışını bağımsız olarak incelemeyi sağlar.
+Kurulum ve CLI kullanımı [ana kılavuzda](../README.md#kurulum) yer alır.
+[Demo akışı](demo.md) aynı rapor ve önem eşiği kontrollerini yerelde gösterir.
 
 ## Navigation
 

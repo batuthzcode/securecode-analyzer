@@ -105,6 +105,15 @@ def test_analyzer_demo_produces_exact_findings() -> None:
     report = format_findings_json(findings)
     assert _DEMO_LITERAL not in report
     assert '"total": 5' in report
+    assert [
+        item["rule_name"] for item in json.loads(report)["findings"]
+    ] == [
+        "Hardcoded Secret",
+        "Long Function",
+        "Naming Convention",
+        "TODO/FIXME Comment",
+        "Empty Except Block",
+    ]
 
 
 def test_demo_module_is_not_loaded_by_sample_app() -> None:

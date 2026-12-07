@@ -1,5 +1,10 @@
 # Sample Web Application - Technical Design
 
+Uygulanan Flask uygulaması `create_app` ile kurulur. Rotalar ve HTML şablonları
+aynı görev modelini ve bellek içi depoyu kullanır. Statik analiz örneği ve tarama
+için ayrılmış bağımlılık girdisi çalışma zamanından bağımsız tutulur.
+[Mimari özet](../../architecture.md) analiz ve CI bağlantılarını gösterir.
+
 ## Genel Yaklaşım
 
 Sample Web Application, Static Code Analyzer ve Dependency Scanner bileşenlerinin test edilmesi için geliştirilecek basit bir Flask uygulamasıdır.

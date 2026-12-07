@@ -50,10 +50,11 @@ def _format_finding(finding: Finding) -> str:
         location += f":{finding.column_number}"
 
     severity = finding.severity.value.upper()
+    rule_name = f" [{finding.rule_name}]" if finding.rule_name else ""
 
     return (
         f"[{severity}] "
         f"{finding.rule_id} "
         f"{location} - "
-        f"{finding.message}"
+        f"{finding.message}{rule_name}"
     )

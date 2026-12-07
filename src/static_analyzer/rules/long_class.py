@@ -60,6 +60,7 @@ class LongClassRule(BaseRule):
             findings.append(
                 Finding(
                     rule_id=self.rule_id,
+                    rule_name=self.name,
                     message=message,
                     file_path=file_path,
                     line_number=node.lineno,

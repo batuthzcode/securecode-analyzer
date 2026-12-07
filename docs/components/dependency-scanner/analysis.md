@@ -1,5 +1,10 @@
 # Dependency Scanner - Analysis
 
+İlk sürüm, kesin sürümü belirtilen Python bağımlılıklarını tarar. Normal kullanımda
+OSV’ye sorgu gönderir. Çevrimdışı demo ve CI aynı taramayı kaydedilmiş yanıtla
+yapabilir. Çıktıda bulunan advisory, önem seviyesi ve biliniyorsa düzeltilen sürüm
+yer alır. [Güncel kapsam](../../scope.md) ile [demo akışına](../../demo.md) bak.
+
 ## Amaç
 
 Bu bileşenin amacı, Python projelerinde kullanılan bağımlılıkları inceleyerek bilinen güvenlik açıklarını tespit etmektir.

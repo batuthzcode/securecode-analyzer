@@ -1179,6 +1179,10 @@ Sub-task’ler:
 * API bağımlılığını yaz.
 * Güvenli sürüm bilgisinin her zaman bulunmayabileceğini yaz.
 
+**Durum:** Tamamlandı. Cross-platform kurulum, iki CLI'ın text/JSON ve
+severity-gate kullanımı, canlı/yerel OSV ayrımı, exit code sözleşmeleri ve
+bilinen sınırlamalar root [`README.md`](../README.md) içinde belgelenmiştir.
+
 ## Backlog 5.7 — Son teknik dokümantasyon
 
 **Öncelik:** P1
@@ -1194,6 +1198,10 @@ Sub-task’ler:
 * Teknik tasarımı gerçek mimariye göre güncelle.
 * Proje planında tamamlanan ve tamamlanmayan işleri işaretle.
 * Mimari kararları güncelle.
+
+**Durum:** Tamamlandı. [Mimari kararlar](architecture.md) ve
+[gerçekleşen kapsam](scope.md) üretim koduna göre güncellendi. Her bileşenin
+analiz ve tasarım belgelerinde ilk sürümün gerçekleşen kapsamı belirtildi.
 
 ## Backlog 5.8 — Demo ve sunum
 
@@ -1226,6 +1234,11 @@ Sub-task’ler:
 * Karşılaşılan riskleri ve öğrendiklerini anlat.
 * Opsiyonel geliştirmeleri belirt.
 
+**Durum:** Yerel demo komutları, beklenen raporlar ve beş dakikalık sunum
+akışı [demo kılavuzunda](demo.md) hazır. Kaydedilmiş OSV verisi internet
+kesintisinde kullanılabilir. GitHub Actions görünümü, sunulacak commit’e ait
+çalışma üzerinden gösterilir.
+
 ## Hafta 5 teslimleri
 
 * GitHub Actions pipeline
@@ -1237,7 +1250,7 @@ Sub-task’ler:
 * Demo senaryosu
 * Son Pull Request
 * Proje sunumu
-* Son haftalık rapor
+* [Son haftalık rapor](final-report.md)
 
 # 11. İşler Arası Bağımlılıklar
 

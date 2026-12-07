@@ -16,6 +16,7 @@ def _finding(
     line_number: int = 1,
     column_number: int | None = 1,
     severity: Severity = Severity.WARNING,
+    rule_name: str | None = None,
 ) -> Finding:
     """Create a finding with configurable formatter data."""
 
@@ -26,6 +27,7 @@ def _finding(
         line_number=line_number,
         severity=severity,
         column_number=column_number,
+        rule_name=rule_name,
     )
 
 
@@ -58,6 +60,14 @@ def test_single_finding_uses_expected_format() -> None:
         "\n"
         "1 finding found."
     )
+
+
+def test_text_output_includes_a_named_rule() -> None:
+    finding = _finding(rule_name="Hardcoded Secret")
+
+    result = format_findings_text([finding])
+
+    assert "Possible hardcoded secret found. [Hardcoded Secret]" in result
 
 
 def test_multiple_findings_use_expected_format() -> None:
